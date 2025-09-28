@@ -1,0 +1,9 @@
+# Ignorar compilados y temporales
+/build/
+/nbproject/private/
+/dist/
+/out/
+
+# Archivos de NetBeans
+*.class
+*.jar
